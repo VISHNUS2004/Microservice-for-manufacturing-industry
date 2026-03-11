@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-sample",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "production-service": "node microservices/production-service/index.js",
+    "machine-service": "node microservices/machine-service/index.js",
+    "quality-service": "node microservices/quality-service/index.js",
+    "supplychain-service": "node microservices/supplychain-service/index.js",
+    "run-all": "concurrently \"npm run production-service\" \"npm run machine-service\" \"npm run quality-service\" \"npm run supplychain-service\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
